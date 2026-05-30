@@ -26,11 +26,17 @@ Lock POT into a stream — the recipient withdraws the proportionally-accrued ba
 
 ---
 
-## 🎥 Demo
+## 🚀 Getting Started
 
-> Demo video: *(paste YouTube / IPFS link before submission)*
+### Prerequisites
 
-### Quick start (4 terminals in WSL)
+- **Linux (Ubuntu 20.04+)** or **WSL2** on Windows
+- **Rust** + `cargo-contract` (`cargo install cargo-contract`)
+- **Node.js** ≥ 18 + npm
+- **substrate-contracts-node** v0.41+ (Linux binary)
+- **Polkadot.js browser extension** (or Talisman)
+
+### Quick start (4 terminals)
 
 ```bash
 # Terminal 1 — local node
@@ -46,7 +52,7 @@ npm run tick
 cd web && npm run dev
 ```
 
-Open **http://localhost:3001**.
+Open **http://localhost:3000**.
 
 Connect the **Polkadot.js** extension with Alice / Bob / Charlie using dev seed:
 ```
