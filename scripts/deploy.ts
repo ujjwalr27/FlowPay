@@ -45,8 +45,9 @@ async function main() {
 
   await new Promise<void>((resolve, reject) => {
     code.tx
-      .new({ gasLimit, storageDepositLimit: null, value: 0 })
-      .signAndSend(deployer, ({ status, contract, dispatchError }) => {
+      .new({ gasLimit: gasLimit as any, storageDepositLimit: null, value: 0 })
+      .signAndSend(deployer, (result: any) => {
+        const { status, dispatchError, contract } = result;
         if (dispatchError) {
           reject(new Error(dispatchError.toString()));
           return;
