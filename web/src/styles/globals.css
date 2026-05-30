@@ -1,0 +1,83 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  background:
+    radial-gradient(ellipse 70% 35% at 12% -5%, rgba(59, 130, 246, 0.12) 0%, transparent 55%),
+    radial-gradient(ellipse 55% 35% at 88% 105%, rgba(59, 130, 246, 0.06) 0%, transparent 55%),
+    #06080d;
+  color: #e8e8ee;
+  font-family: var(--font-inter), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ── Typography utilities ──────────────────────────────────────────── */
+
+/* tabular numbers for figures */
+.tabular { font-variant-numeric: tabular-nums; }
+
+/* numbers + addresses */
+.font-mono,
+code,
+input[type="number"] {
+  font-family: ui-monospace, SFMono-Regular, "JetBrains Mono", "Menlo", monospace;
+}
+
+/* monospace eyebrow / section caption (e.g. "03 · HOW IT WORKS") */
+.eyebrow {
+  font-family: ui-monospace, SFMono-Regular, "JetBrains Mono", "Menlo", monospace;
+  font-size: 11px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: #6b6b7b;
+}
+
+/* tiny monospace stat / field label */
+.tech-label {
+  font-family: ui-monospace, SFMono-Regular, "JetBrains Mono", "Menlo", monospace;
+  font-size: 10.5px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #6b6b7b;
+}
+
+/* italic display accent (used in big headings) */
+.accent-italic {
+  font-style: italic;
+  background: linear-gradient(100deg, #60A5FA 0%, #3B82F6 60%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* ── Components ─────────────────────────────────────────────────────── */
+
+/* hairline card border helper */
+.hairline { border: 1px solid rgba(255, 255, 255, 0.06); }
+
+/* scrollbar polish */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #23232e; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #2f2f3d; }
+
+/* Hide number input spinners */
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+input[type="number"] { -moz-appearance: textfield; }
+
+/* Shimmer gradient for progress bar */
+.shimmer-bar {
+  background: linear-gradient(90deg, #3B82F6 0%, #60A5FA 40%, #3B82F6 60%, #60A5FA 100%);
+  background-size: 200% 100%;
+  animation: shimmer 2.5s linear infinite;
+}

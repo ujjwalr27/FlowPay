@@ -1,0 +1,33 @@
+[package]
+name = "flow_pay"
+version = "0.1.0"
+authors = ["Your Name <your@email.com>"]
+edition = "2021"
+
+[lib]
+path = "lib.rs"
+
+[features]
+default = ["std"]
+std = [
+    "ink/std",
+    "scale/std",
+    "scale-info/std",
+]
+ink-as-dependency = []
+
+[dependencies]
+ink = { version = "5.0", default-features = false }
+scale = { package = "parity-scale-codec", version = "3", default-features = false, features = ["derive"] }
+scale-info = { version = "2.6", default-features = false, features = ["derive"] }
+
+[dev-dependencies]
+ink_e2e = { version = "5.0" }
+
+[profile.release]
+lto = true
+opt-level = "z"
+codegen-units = 1
+
+[profile.dev]
+overflow-checks = true
