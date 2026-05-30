@@ -1,0 +1,19 @@
+# Rust / Ink!
+target/
+Cargo.lock
+
+# Node
+node_modules/
+web/node_modules/
+
+# Next.js
+web/.next/
+web/out/
+
+# Env
+web/.env.local
+.env
+
+# OS
+.DS_Store
+Thumbs.db

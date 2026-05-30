@@ -1,0 +1,20 @@
+{
+  "name": "flow-pay",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "deploy": "ts-node scripts/deploy.ts",
+    "tick": "ts-node scripts/tick-blocks.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "ts-node": "^10",
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@polkadot/api": "^12.0.0",
+    "@polkadot/api-contract": "^12.0.0",
+    "@polkadot/keyring": "^12.0.0",
+    "@polkadot/util": "^12.0.0"
+  }
+}
